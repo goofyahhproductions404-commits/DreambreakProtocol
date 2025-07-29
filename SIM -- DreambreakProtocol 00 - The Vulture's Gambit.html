@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Vulture's Gambit - A Blackout Brutale Story</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;family=Share+Tech+Mono&amp;display=swap" rel="stylesheet"/>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+body {
+    background-color: #0d0d0d;
+    color: #e0e0e0;
+    font-family: 'Share Tech Mono', monospace;
+    padding: 3rem;
+    line-height: 1.8;
+}
+
+.story-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 3rem;
+    background: rgba(15, 15, 15, 0.95);
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.1);
+    border: 1px solid rgba(0, 255, 255, 0.2);
+    border-radius: 10px;
+}
+
+h1, h2, h3 {
+    text-align: center;
+    animation: glitch 1.5s infinite;
+    margin-top: 4rem;
+    margin-bottom: 2rem;
+    color: #00fff7;
+}
+
+h1 {
+    font-size: 2.8rem;
+    color: #00fff7;
+}
+
+h2 {
+    font-size: 2.2rem;
+}
+
+h3 {
+    font-size: 1.6rem;
+    color: #ff00c1;
+}
+
+p {
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+@keyframes glitch {
+    0% { text-shadow: 1px 1px #ff00c1, -1px -1px #00fff7; }
+    25% { text-shadow: -2px 0 #ff00c1, 2px 0 #00fff7; }
+    50% { text-shadow: 1px -1px #00fff7, -1px 1px #ff00c1; }
+    75% { text-shadow: 0 2px #00fff7, 0 -2px #ff00c1; }
+    100% { text-shadow: 1px 1px #ff00c1, -1px -1px #00fff7; }
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: repeating-linear-gradient(180deg, rgba(0,255,255,0.02) 0px, transparent 2px);
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Terminal style header blocks */
+.terminal-box {
+    background-color: rgba(0, 255, 247, 0.08);
+    border: 1px solid #00fff7;
+    padding: 2rem;
+    margin: 3rem 0;
+    font-family: 'Share Tech Mono', monospace;
+    color: #00fff7;
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.2);
+    position: relative;
+}
+
+/* Blinking cursor at bottom */
+.cursor {
+    display: inline-block;
+    width: 10px;
+    height: 20px;
+    background-color: #ff00c1;
+    margin-left: 5px;
+    animation: blink 1s step-start infinite;
+    vertical-align: bottom;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
+
+/* Security camera overlay */
+.cam-overlay {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    color: #00fff7;
+    font-size: 0.85rem;
+    background: rgba(0,0,0,0.4);
+    padding: 0.5rem 1rem;
+    border: 1px solid #00fff7;
+    z-index: 999;
+    font-family: 'Share Tech Mono', monospace;
+    box-shadow: 0 0 10px rgba(0,255,255,0.3);
+}
+</style></head>
+<body class="antialiased"><div class="cam-overlay">CAM 03 — ACTIVE | SECURE FEED ENABLED</div>
+<div class="story-container">
+<h1 class="text-4xl font-bold">The Vulture's Gambit</h1>
+<p class="author text-lg">A Blackout Brutale Story</p>
+<div class="page-break">[--- PAGE BREAK ---]</div>
+<section>
+<div class="terminal-box"><h2>PART I: THE PROCLAMATION OF THE "STATIC TITHE"</h2><span class="cursor"></span></div>
+<h3>Scene: The Pulse Market. Night.</h3>
+<p>The air hums with the usual chaos of Nexus—flickering neon, the distant shriek of sirens, and the low thrum of a thousand illicit deals. On every public broadcast screen, from giant holos plastered on crumbling Brutalist towers to grimy monitors in back-alley dope dens, the feed suddenly cuts to black. A symbol, a perfectly balanced set of scales made of crackling green static, materializes before resolving into the face of <span class="character-name">'Parley' Jex</span>.</p>
+<p>His form is unnervingly stable, a glitch-free island in a sea of data noise. His voice, a synthesized and perfectly neutral baritone, echoes from every speaker, cutting through the market's din.</p>
+<blockquote><span class="character-name">JEX (V.O.):</span><br/> "By the authority of the Trap Palace Accords, a new protocol is now in effect. For the continued stability and regulated flow of assets within Nexus, a 'Static Tithe' is hereby enacted."</blockquote>
+<p>A list of taxed goods scrolls beside his impassive face: <em>Psychoactive Substances, Weaponry, Black Market Cybernetics, Raw Chemical Precursors, Illicit Information.</em></p>
+<blockquote><span class="character-name">JEX (V.O.):</span><br/> "A thirty percent (30%) tax, payable in raw, untraceable Static, will be levied on all designated transfers. Our auditors are now in the field. Non-compliance will be met with immediate and binding contractual enforcement. The Palace thanks you for your cooperation. This broadcast will not repeat."</blockquote>
+<p>The screens cut back to their regularly scheduled noise, leaving a stunned silence in their wake.</p>
+<h3>Scene: Stim Sector 9 Workshop. Moments later.</h3>
+<p>The workshop is a hell of noise and motion. <span class="character-name">"Scrap" Riva</span> is showering a reinforced buggy chassis with a plasma welder while high-tempo industrial music blasts from a speaker. <span class="character-name">Vex</span>, the Rush Captain, is pacing like a caged wolf, barking into a comm unit.</p>
+<blockquote><span class="character-name">VEX:</span><br/> "No, you don't 'check it out later,' you push through! Tempo is everything! If you—"</blockquote>
+<p>The workshop door flies open and slams against the wall. <span class="character-name">Jolt</span>, their fastest scavenger, stumbles in, gasping for air. He isn't bloody, but he looks... hollow. His usual kinetic energy is gone, replaced by a deep, shuddering exhaustion. He drops a half-empty bag on the floor.</p>
+<blockquote><span class="character-name">RIVA:</span><br/> (Flipping up her goggles, annoyed)<br/> "Watch the frame, Jolt! What's your damage? You look like you just mainlined saline."</blockquote>
+<blockquote><span class="character-name">JOLT:</span><br/> (Voice raspy)<br/> "The... the Tithe. It's real. They were waiting at the 9BL0CK checkpoint."</blockquote>
+<p>Vex ends his call, his face a mask of contemptuous disbelief.</p>
+<blockquote><span class="character-name">VEX:</span><br/> "They? Who's 'they'? You get into a scrap with some Purple Reign slugs?"</blockquote>
+<blockquote><span class="character-name">JOLT:</span><br/> "No! It was... just one guy. Slicked back hair, all smiles. Called himself Rojo Spite. He didn't... he didn't even touch me. He just... <em>pulled</em>."<br/> (Jolt clutches his chest, his eyes wide with a remembered violation.)<br/> "I felt my Drip getting siphoned. My speed, my buzz... he just sucked it right out of me. Took his thirty percent of the chems and said, 'Have a productive day.'"</blockquote>
+<p>Vex's face twists from disbelief to pure, unadulterated rage. He kicks a nearby tool cart, sending wrenches scattering across the concrete floor.</p>
+<blockquote><span class="character-name">VEX:</span><br/> "They put a <em>chokehold</em> on us! A speedbump! They're trying to make us slow down!"</blockquote>
+<p>His comm unit crackles to life. The voice is <span class="character-name">Viktor Kane's</span>—cold, precise, and cutting through Vex's fury like a scalpel.</p>
+<blockquote><span class="character-name">VIKTOR KANE (COMMS):</span><br/> "Vex. Report. What is this disruption to my supply chain?"</blockquote>
+<blockquote><span class="character-name">VEX:</span><br/> "Viktor, the Palace... they're taxing us. Taxing our <em>tempo</em>! They've got some Drip-vampire out there bleeding our runners dry."</blockquote>
+<p>There is a long, chilling pause on the other end.</p>
+<blockquote><span class="character-name">VIKTOR KANE (COMMS):</span><br/> "Unacceptable. This variable will be corrected. Get me a full report on this... 'auditor.' Now."</blockquote>
+<h3>Scene: Purple Reign Sanctum. A dimly lit, velvet-lined room.</h3>
+<p>The only sounds are the slow drip of melting ice in a crystal glass and the soft, methodical click of an abacus. <span class="character-name">Selene Marlowe</span>, the Sizzurp Queen, sits in a high-backed chair, observing the patterns of smoke rising from a stick of incense. <span class="character-name">"Abacus" Finn</span> is at his desk, his fingers moving slowly over the wooden beads.</p>
+<p>The door opens silently. <span class="character-name">"Grave" Martel</span> enters, his heavy trench coat making no sound. He stands in the center of the room, waiting patiently to be acknowledged.</p>
+<blockquote><span class="character-name">SELENE:</span><br/> (Without turning)<br/> "The opiate shipment from the Shadow Clinics, Martel. Report."</blockquote>
+<blockquote><span class="character-name">MARTEL:</span><br/> (His voice a low, flat rumble)<br/> "The shipment was intercepted at the edge of our territory. We lost thirty percent of the product."</blockquote>
+<p>Finn's clicking stops. Selene turns her head slowly, her eyes calm but cold.</p>
+<blockquote><span class="character-name">SELENE:</span><br/> "Lost? SS9 does not have the precision for a clean intercept."</blockquote>
+<blockquote><span class="character-name">MARTEL:</span><br/> "It was not Stim Sector. It was a Trapline unit. A woman. Matronly. She called herself Mother Mercy. No shots were fired. My men... they reported feeling an overwhelming sense of peace. A desire to comply. She smiled the entire time. Called it a 'tithe.' Left a receipt."</blockquote>
+<p>Finn lets out a quiet, shaky breath.</p>
+<blockquote><span class="character-name">FINN:</span><br/> "Matron... I've been running the projections since the broadcast. It's not just shipments. They're skimming the Static from our protection rackets. They know our revenue streams. At thirty percent... we are no longer a syndicate. We are a subsidiary. We'll be operating at a loss within the week."</blockquote>
+<p>Selene Marlowe says nothing for a full minute. The silence in the room becomes a heavy, suffocating thing. She finally picks up her glass, the ice clinking softly.</p>
+<blockquote><span class="character-name">SELENE:</span><br/> "They are adjusting the rhythm... without our permission."<br/> (She takes a slow, deliberate sip.)<br/> "This is an imbalance that must be corrected. Immediately."</blockquote>
+</section>
+<div class="page-break">[--- PAGE BREAK ---]</div>
+<section>
+<div class="terminal-box"><h2>PART II: THE FUTILE RETALIATIONS</h2><span class="cursor"></span></div>
+<h3>Scene: A Grimy Alley at the Edge of 9BL0CK. The SS9 Staging Area.</h3>
+<p>Two souped-up vehicles, little more than armored frames with oversized engines, idle with a throbbing, impatient roar. <span class="character-name">Vex</span> stands on the hood of one, brandishing a custom assault rifle. He's radiating pure, stimulant-fueled aggression. His non-Echo crew, armed to the teeth, look up at him, their eyes wide with a mix of fear and adrenaline.</p>
+<blockquote><span class="character-name">VEX:</span><br/> "Alright, you twitchers! Listen up! The Palace thinks they can put a boot on our neck, think they can slow us down! But they forgot one thing!"<br/> (He slams his fist on the hood for emphasis.)<br/> "WE DON'T HAVE A FUCKING SLOW! There is only fast and faster! We are going to hit their little toll booth so hard it gets wiped off the map! No tactics, no bullshit! Just pure, uncut tempo! We are the fucking storm!"</blockquote>
+<p>A ragged cheer goes up from the crew. <span class="character-name">Viktor Kane's</span> voice, cold and analytical, cuts into Vex's earpiece, a private channel only he can hear.</p>
+<blockquote><span class="character-name">VIKTOR KANE (COMMS):</span><br/> "Your objective is simple, Vex. Overwhelm and erase. Show them what happens when a system of control meets a system of chaos. Do not fail."</blockquote>
+<blockquote><span class="character-name">VEX:</span><br/> (To his crew)<br/> "Let's ride!"</blockquote>
+<p>The two vehicles tear out of the alley, engines screaming. They blast through the streets, a blur of metal and fury, heading for the Trapline tithing station—a reinforced checkpoint glowing with the Palace's signature green energy.</p>
+<p>As they bear down on the target, Vex's driver grips the wheel, a manic grin on his face.</p>
+<blockquote><span class="character-name">DRIVER:</span><br/> "No guards! They're wide open!"</blockquote>
+<p>Suddenly, a shimmering wall of what looks like TV static erupts from the ground directly in front of them. The driver yanks the wheel, but the vehicle passes right through it, unharmed.</p>
+<blockquote><span class="character-name">VEX:</span><br/> "It's a holo! Keep going!"</blockquote>
+<p>But something is wrong. Vex looks to his left and sees their second vehicle, which should be beside them, now suddenly fifty feet behind them and veering right. He looks forward again. The checkpoint seems to be getting... further away.</p>
+<blockquote><span class="character-name">DRIVER:</span><br/> (Panic creeping into his voice)<br/> "What's happening? I'm flooring it, but the world's... buffering!"</blockquote>
+<p>A second phantom wall flickers into existence. This time, it's a perfect mirror image of their own vehicle, rushing toward them. The driver screams and swerves violently. The real second vehicle, trying to correct its own course, does the same.</p>
+<p>The result is a devastating, grinding crash of metal on metal as SS9's two attack vehicles slam into each other. The assault is over before it even began. Vex, thrown from the wreckage, looks up to see the Trapline checkpoint, completely untouched. On its wall, a single word is painted in glowing, shifting code-graffiti: <span class="character-name">RECALCULATING</span>. The humiliation is absolute.</p>
+<h3>Scene: A Quiet Rooftop Overlooking the Trap Palace.</h3>
+<p>The night is still. <span class="character-name">Grave Martel</span> and a team of three of his best non-Echo enforcers, all dressed in dark, non-reflective gear, lie prone. They are disciplined, silent, observing. <span class="character-name">Selene Marlowe's</span> voice comes through Martel's discreet earpiece.</p>
+<blockquote><span class="character-name">SELENE (COMMS):</span><br/> "The asset is in position. Hush has confirmed the target's route. He is predictable. Maintain discipline."</blockquote>
+<blockquote><span class="character-name">MARTEL:</span><br/> (Whispering into his wrist comm)<br/> "Understood. Target is a mid-level Static launderer for the Palace. We take him, we get leverage. Simple extraction."</blockquote>
+<p>His second-in-command, a sharp-faced man named <span class="character-name">Kael</span>, points.</p>
+<blockquote><span class="character-name">KAEL:</span><br/> "There. Just like she said."</blockquote>
+<p>A lone figure walks down the street below, carrying a data-briefcase. It's a clean shot, an easy ambush. Martel gives a subtle hand signal. The team prepares to move, silent as ghosts.</p>
+<p>Suddenly, a soft, pleasant chime echoes through the alley below them. From a side street, a matronly figure emerges, pushing a small cart laden with what look like steaming teacups. It's <span class="character-name">Mother Mercy Tesh</span>. She smiles warmly at the target.</p>
+<blockquote><span class="character-name">MOTHER MERCY:</span><br/> "A long night, sir. Perhaps a calming infusion to see you home?"</blockquote>
+<p>The target pauses, looking tempted. Martel tenses. This wasn't in the intel.</p>
+<blockquote><span class="character-name">MARTEL:</span><br/> (Whispering urgently)<br/> "Hush, what is this? Identify the new variable."</blockquote>
+<p>His earpiece crackles. It's <span class="character-name">Hush's</span> voice, but it sounds... distant. Dreamy.</p>
+<blockquote><span class="character-name">HUSH (COMMS):</span><br/> "Everything is fine, Martel. So calm... She just wants to help. It's so peaceful here... so safe..."</blockquote>
+<p>A cold dread washes over Martel. He looks at his men. Kael's eyes are unfocused, a placid smile on his face. The other two have lowered their weapons, their postures completely relaxed. Down below, Mother Mercy looks directly up at their rooftop position, her smile widening. She doesn't need to see them; she can feel their aggression fading, their intent dissolving into a warm, placid fog.</p>
+<p>The target accepts a cup of tea. Mother Mercy gently takes the briefcase from his other hand, places it on her cart, and continues on her way, humming a soft tune. Martel is the only one left with his wits about him, fighting against a psychic wave of profound apathy. He has just enough clarity to realize the truth.</p>
+<blockquote><span class="character-name">MARTEL:</span><br/> (To himself, a grim whisper)<br/> "We weren't the hunters. We were the test."</blockquote>
+<p>They hadn't just been out-fought; they'd been played from the very start. Their own intelligence network had been turned into the delivery system for their defeat.</p>
+</section>
+<div class="page-break">[--- PAGE BREAK ---]</div>
+<section>
+<div class="terminal-box"><h2>PART III: THE UNHOLY TRUCE</h2><span class="cursor"></span></div>
+<h3>Scene: The Hollow Fields. Deep Night.</h3>
+<p>The air is dead and cold. Grey dust, the psychic residue of forgotten grief, coats everything under the oppressive gaze of the two moons, Shade and Phantasm. The only sound is a low, mournful wind whispering through the skeletal, leafless trees. This is neutral ground by virtue of being a place no one wants.</p>
+<p><span class="character-name">Selene Marlowe</span> is already there, standing beside a petrified, lightning-scarred tree. She is a splash of deep purple velvet against the monochrome landscape. At her side, silent and massive, is <span class="character-name">"Grave" Martel</span>, his dark trench coat making him almost one with the shadows. They are perfectly still, patient as gravestones.</p>
+<p>A distant, angry roar grows louder, and a single, stripped-down SS9 buggy careens into the clearing, its headlights cutting through the gloom. It skids to a halt, kicking up a plume of grey dust that settles slowly in the still air. <span class="character-name">Viktor Kane</span> vaults out before it fully stops. He is kinetic energy personified, his wiry frame practically vibrating with barely contained rage. Behind him, <span class="character-name">"Vex"</span> climbs out, clutching an assault rifle, his eyes darting around, scanning the dead landscape for threats that aren't there.</p>
+<p>Viktor stalks towards Selene, stopping a dozen feet away. Vex and Martel lock eyes, a silent, deadly promise passing between them.</p>
+<blockquote><span class="character-name">VIKTOR KANE:</span><br/> "Quite a backdrop for a surrender, Sizzurp Queen. Did you run out of pillows to cry into?"</blockquote>
+<p>Selene doesn't flinch. Her voice is as calm and cold as the air around them.</p>
+<blockquote><span class="character-name">SELENE:</span><br/> "My operations remain sovereign, Catalyst. I am here because my projections show a mutually assured decline. A state of... unacceptable lethargy."</blockquote>
+<blockquote><span class="character-name">VIKTOR KANE:</span><br/> (A short, harsh laugh)<br/> "Decline? We were humiliated! They turned our own tempo against us, made us crash and burn! Don't dress it up with your slow-motion poetry. Why am I here?"</blockquote>
+<blockquote><span class="character-name">SELENE:</span><br/> "Because your fire is being starved of fuel. And my kingdom is being bled dry."<br/> (She takes a single, deliberate step forward. Martel remains motionless.)<br/> "Your chaos cannot break their control. My control cannot anticipate their chaos. Alone, we are simply two different flavors of failure."</blockquote>
+<p>Vex growls under his breath, shifting his weight. Martel's hand subtly moves inside his coat.</p>
+<blockquote><span class="character-name">VEX:</span><br/> "We don't fail. We just find a new angle of attack."</blockquote>
+<blockquote><span class="character-name">SELENE:</span><br/> (Ignoring Vex completely, her eyes locked on Viktor)<br/> "There is no new angle. The Trapline does not fight, it restricts. The Static Tithe is a leash, Viktor. A leash they have placed around both our necks."</blockquote>
+<p>Viktor falls silent, his jaw working. The truth of her words is a bitter pill. He stares past her, at the dead trees, the void-like moon, the wreckage of his pride. He hates her. He hates her faction, her philosophy, her infuriating, syrupy calm. But she is right.</p>
+<blockquote><span class="character-name">VIKTOR KANE:</span><br/> (His voice low, venomous)<br/> "So what? You want to hold hands? Sing campfire songs while the Palace picks our pockets?"</blockquote>
+<blockquote><span class="character-name">SELENE:</span><br/> "I am proposing an intersection of interests. A temporary synthesis. Their power is not in their enforcers. It is in the fear their leverage creates. It is in the data vaults of the Trap Palace."<br/> (She raises a single, perfectly manicured finger.)<br/> "We can continue to bite at each other's ankles... or we can turn and bite the hand that holds the leash."</blockquote>
+<p>The wind howls, a lonely, desolate sound. Viktor Kane looks from Selene's calm, impassive face to Vex's twitchy rage, then back. He sees his own failure reflected in the eyes of his most hated rival. And in that reflection, he sees the cold, hard logic of survival.</p>
+<blockquote><span class="character-name">VIKTOR KANE:</span><br/> (His voice low, venomous)<br/> "Fine."<br/> (He spits on the grey dust.)<br/> "One objective. We break the Tithe. We destroy their leverage. And then... this conversation never happened. And we go back to trying to kill each other."</blockquote>
+<blockquote><span class="character-name">SELENE:</span><br/> "That is an acceptable outcome."</blockquote>
+<p>She gives a slow, almost imperceptible nod. Viktor turns on his heel without another word and gets back in the buggy. Vex gives Martel one last hateful glare before following. The buggy roars to life and speeds away, disappearing into the oppressive darkness of the Hollow Fields, leaving Selene and Martel alone once more in the profound, waiting silence. The unholy alliance has been forged.</p>
+</section>
+<div class="page-break">[--- PAGE BREAK ---]</div>
+<section>
+<div class="terminal-box"><h2>PART IV: THE PLAN: THE BLACKMAIL BOMB</h2><span class="cursor"></span></div>
+<h3>Scene: A forgotten Pumping Station in the Sub-basements of Nexus.</h3>
+<p>The air is thick with the smell of rust and stagnant water. A single, naked bulb flickers erratically, casting long, dancing shadows across the damp concrete walls. This is the neutral ground chosen for the war council, a place of deep decay where no faction holds sway.</p>
+<p>The two crews stand on opposite sides of the room, separated by a chasm of mutual hatred.</p>
+<p>On one side, the SS9 specialists. <span class="character-name">Vex</span> paces back and forth, a caged animal, his rifle held loosely but ready. <span class="character-name">"Scrap" Riva</span> is hunched over a portable datapad, her fingers flying across the screen as she runs diagnostics on a schematic, a low hum and the smell of ozone emanating from the device.</p>
+<p>On the other side, the Purple Reign contingent. <span class="character-name">"Grave" Martel</span> stands perfectly still, hands clasped behind his back, his presence a heavy anchor of silence in the tense room. Beside him, <span class="character-name">"Abacus" Finn</span> looks deeply uncomfortable, clutching a small ledger to his chest as if for protection, his eyes darting nervously.</p>
+<p>Martel breaks the silence, his voice flat and devoid of emotion.</p>
+<blockquote><span class="character-name">MARTEL:</span><br/> "The Palace itself is a fortress. Reinforced, shielded. A direct kinetic assault is suicide. We all witnessed that."</blockquote>
+<p>He glances pointedly at Vex, who stops pacing and glares back.</p>
+<blockquote><span class="character-name">VEX:</span><br/> "We didn't hit them hard enough. There's no fortress that can stand up to enough fire. We bring the whole fucking crew, we bring the Methyl-Demon, and we turn that Palace into a glass crater. Simple."</blockquote>
+<p>Finn flinches at the mention of the Valeron echo.</p>
+<blockquote><span class="character-name">FINN:</span><br/> (His voice quiet, precise)<br/> "The expenditure of resources would be... catastrophic. And pointless. Their power isn't in their walls, Captain Vex. It's in the blackmail stored in their primary data vaults. It is a weapon of leverage, not firepower. You can't blow up a threat."</blockquote>
+<blockquote><span class="character-name">VEX:</span><br/> "Watch me."</blockquote>
+<p>Riva looks up from her datapad for the first time, a spark of genuine excitement in her eyes. She taps the screen, projecting a shimmering, complex blueprint of the Trap Palace's core between the two groups.</p>
+<blockquote><span class="character-name">RIVA:</span><br/> "He's right. The cowboy way won't work. The vaults are shielded against external kinetic and EM attacks. But... they're not designed to handle a massive <em>internal</em> power surge. They're designed for containment, not dispersal."</blockquote>
+<p>Martel raises a single, questioning eyebrow.</p>
+<blockquote><span class="character-name">MARTEL:</span><br/> "Explain."</blockquote>
+<blockquote><span class="character-name">RIVA:</span><br/> (A manic grin spreading across her face)<br/> "We don't try to crack it. We don't try to delete it. We <em>pop</em> it. Like a balloon. I can build a device, a 'Static Bomb.' We get it to the vault's physical terminal and trigger it. It'll overload the containment field from the inside. It'll force a system-wide cascade failure. It'll dump <em>everything</em>. Every dirty secret, every piece of blackmail, onto every open channel in Nexus."</blockquote>
+<p>A heavy silence falls over the room. The sheer, beautiful chaos of the idea hangs in the air.</p>
+<blockquote><span class="character-name">FINN:</span><br/> (Swallowing hard)<br/> "Our secrets, too. Everything."</blockquote>
+<blockquote><span class="character-name">VEX:</span><br/> "Yeah. And? Let 'em see. At least we won't have a leash on our necks. I like it. It's loud."</blockquote>
+<p>Martel nods slowly, the plan's brutal logic appealing to his sense of efficiency.</p>
+<blockquote><span class="character-name">MARTEL:</span><br/> "It is a weapon of Mutually Assured Exposure. The Tithe dies because the threat that backs it becomes meaningless. Viable."<br/> (He turns to his crew, his voice shifting into command mode.)<br/> "This is how we proceed. Purple Reign will handle infiltration. My team, along with the asset <span class="character-name">Jackie</span>, will breach their lower security sectors. Our objective is to get your device to the vault terminal."<br/> (He looks at Finn.)<br/> "Finn. Your task is to siphon the requisite Static to power this... bomb. Do it quietly. We cannot have them tracking the power drain."<br/> (His cold eyes land on Vex.)<br/> "Your role is the distraction. A massive, frontal assault. Loud, as you put it. You will draw their primary enforcers—<span class="character-name">Rojo Spite</span>, <span class="character-name">Scrawl</span>, their entire security force—to the front door. You are the sledgehammer that breaks their focus."</blockquote>
+<p>Vex bares his teeth in what might be a smile. The plan is an insult to his intelligence but a perfect use of his aggression.</p>
+<blockquote><span class="character-name">VEX:</span><br/> "So we're the cannon fodder while your slugs sneak in the back?"</blockquote>
+<blockquote><span class="character-name">MARTEL:</span><br/> "You are the storm that hides the assassin's blade. Play your part. We will play ours."</blockquote>
+<p>Martel extends a hand, not for a handshake, but as a gesture of finality. Vex stares at it with contempt, then gives a sharp, single nod.</p>
+<blockquote><span class="character-name">VEX:</span><br/> "Fine. But when this is over, the truce is over. And if any of your people get in my way during the attack..."</blockquote>
+<blockquote><span class="character-name">MARTEL:</span><br/> "They will have been briefed on the operational parameters. They know not to interfere with the storm."</blockquote>
+<p>Martel turns and walks away, Finn and the rest of his team melting into the shadows behind him.</p>
+<blockquote><span class="character-name">RIVA:</span><br/> (To Vex, her eyes gleaming)<br/> "This is gonna be beautifully messy."</blockquote>
+<blockquote><span class="character-name">VEX:</span><br/> (Staring into the darkness where Martel vanished)<br/> "Yeah. Let's go build our bomb."</blockquote>
+</section>
+<div class="page-break">[--- PAGE BREAK ---]</div>
+<section>
+<div class="terminal-box"><h2>PART V: THE ASSAULT ON THE PALACE</h2><span class="cursor"></span></div>
+<h3>CUT TO: EXT. TRAP PALACE - MAIN ENTRANCE - NIGHT</h3>
+<h3>THE FIRESTORM</h3>
+<p>The night erupts. The full, unrestrained fury of Stim Sector 9 slams into the Trap Palace like a tidal wave of jagged metal and neon tracers. The <span class="character-name">Valeron twins</span>, <span class="character-name">Methyl-Demon</span> and <span class="character-name">Alpha 'Flakka'</span>, lead the charge. The Methyl-Demon unleashes torrents of furious, crackling fire that wash over the Palace's outer walls, causing them to glow cherry-red. Alpha 'Flakka' moves like a ghost at his side, his movements a discordant dance as he pre-emptively dodges defensive turret fire that hasn't even shot yet.</p>
+<p><span class="character-name">Vex</span>, perched in the gunner's nest of a heavily armed buggy, unleashes a torrent of high-caliber rounds, his face a rictus of manic glee.</p>
+<blockquote><span class="character-name">VEX:</span><br/> (Screaming over the din of battle)<br/> "BREAK YOURSELVES ON US! SHOW US WHAT YOU'VE GOT, YOU GHOST-FUCKERS!"</blockquote>
+<p>As if in answer, a figure shimmering with stolen energy appears on the steps of the Palace. <span class="character-name">Rojo Spite</span>. He smiles, a thin, predatory smirk, and raises a hand. The Drip around Vex's buggy suddenly feels... thin. The engine stutters, the gunner's nest lights flicker.</p>
+<blockquote><span class="character-name">VEX'S DRIVER:</span><br/> "We're losing power! He's draining us!"</blockquote>
+<blockquote><span class="character-name">VEX:</span><br/> "THEN GIVE HIM MORE THAN HE CAN FUCKING HANDLE! PUSH IT!"</blockquote>
+<p>From another direction, a wall of pure code-graffiti rises, forming a confusing, shifting maze. <span class="character-name">Scrawl</span> is at work. SS9's forward momentum, their greatest weapon, grinds to a halt as they are funneled into kill zones and forced to navigate a battlefield that rewrites itself every few seconds. The glorious, chaotic charge has devolved into a brutal, disorienting slugfest. It's a meat grinder, but it's working. The Trap Palace's primary defenders are fully engaged.</p>
+<h3>CUT TO: INT. TRAP PALACE - MAINTENANCE TUNNELS - SIMULTANEOUSLY</h3>
+<h3>THE SILENCE</h3>
+<p>The only sound is a faint, rhythmic dripping and the soft padding of boots on grated metal. The air is cold and smells of mildew and ozone. <span class="character-name">Grave Martel</span> leads his small, three-man team and the Echo-assassin, <span class="character-name">Jackie</span>, through the darkness. They move with an unnatural quiet, their discipline absolute.</p>
+<p>Martel holds up a hand, stopping them. He points ahead. A fine, shimmering mist, barely visible, hangs in the air of the corridor before them. It has a faint, lavender scent.</p>
+<blockquote><span class="character-name">MARTEL:</span><br/> (Voice a barely audible whisper)<br/> "Sedative trap. Mother Mercy's work. One breath of that and we're asleep for a week."</blockquote>
+<p>One of his men raises a rebreather, but Martel shakes his head.</p>
+<blockquote><span class="character-name">MARTEL:</span><br/> "Standard filters won't stop it. It's psychic, not just chemical."<br/> (He looks to Jackie, who is leaning against the wall, her eyes half-closed in her characteristic nod-off state.)<br/> "Jackie. Path."</blockquote>
+<p><span class="character-name">Jackie</span> doesn't respond verbally. Her head lolls slightly. She pushes off the wall and begins to walk forward, her movements slow, detached, like a sleepwalker. She weaves through the corridor, taking a bizarre, non-linear path. She steps over a specific floor panel, ducks under a pipe that looks no different from any other, and presses herself against a wall to bypass a section of the mist that seems thinner. She's not seeing the trap; she's sensing the <em>absence</em> of intent, the pockets of psychic calm within the storm.</p>
+<p>Martel and his team follow her exact footsteps, a silent, deadly procession. They navigate three more traps in this way, emerging into a sterile, white corridor leading to a heavy vault door marked: <span class="character-name">CENTRAL DATA REPOSITORY</span>.</p>
+<p>They've made it. But they are not alone.</p>
+<p>Standing before the door, as if he had been waiting for them all along, is <span class="character-name">'Parley' Jex</span>. He is flanked by two guards in sleek, black armor, their faces hidden by mirrored visors. Jex is holding a single, antique-looking stopwatch.</p>
+<blockquote><span class="character-name">'PARLEY' JEX:</span><br/> (His synthesized voice calm, conversational)<br/> "Grave Martel. Your contract with Selene Marlowe stipulates a loyalty clause. Your current actions constitute a severe breach. The penalty is... substantial."</blockquote>
+<blockquote><span class="character-name">MARTEL:</span><br/> "We're here to renegotiate the terms."</blockquote>
+<p>Jex clicks the stopwatch.</p>
+<blockquote><span class="character-name">'PARLEY' JEX:</span><br/> "Negotiations are concluded."</blockquote>
+<p>The guards raise their weapons. The final fight begins. It is the opposite of the chaos outside—it is swift, brutal, and silent.</p>
+<h3>CUT TO: EXT. TRAP PALACE - THE BATTLEFIELD</h3>
+<h3>THE CONVERGENCE</h3>
+<p><span class="character-name">Vex</span> watches Martel's team engage Jex on a cracked feed from a captured security drone.</p>
+<blockquote><span class="character-name">VEX:</span><br/> "They're getting bogged down! That wasn't the plan!"</blockquote>
+<p>He sees Martel's team fighting a losing battle. They're good, but Jex and his guards are better. They're being systematically dismantled. But in their desperation, they've created an opening. Jex is focused on the fight, his attention drawn away from the battlefield outside.</p>
+<p>This is the window.</p>
+<p>Vex grabs his comm, his eyes wild with a sudden, desperate realization. It's not about winning. It's about delivering the payload.</p>
+<blockquote><span class="character-name">VEX:</span><br/> (Screaming into the comm)<br/> "JOLT! NOW! GO, GO, GO!"</blockquote>
+<p>From the shadows of a ruined building, <span class="character-name">Jolt</span> bursts forth. He is a blur of motion, clutching the 'Static Bomb'—a bulky, jury-rigged device humming with barely contained energy—to his chest. He sprints across the battlefield, a lone figure moving against the grain of the entire fight.</p>
+<p>He uses the chaos as cover, vaulting over the wreckage of an SS9 buggy, sliding under a burst of turret fire. <span class="character-name">Rojo Spite</span>, distracted by the Valeron twins, barely registers him. Jolt leaps onto one of <span class="character-name">Scrawl's</span> shifting graffiti walls, using it as a ramp to launch himself toward the Palace steps.</p>
+<p>He lands hard, rolls, and comes up running. One of Jex's guards, hearing the commotion, turns from the fight with Martel. The guard is fast, raising his pulse rifle. But Jolt is faster. He doesn't try to fight. He ducks low, slamming the Static Bomb onto the vault's external control console with a loud, metallic <strong>CLANG</strong>. He pushes a large, red button.</p>
+<p>A piercing, high-frequency whine begins to build. The bomb's indicator lights flash from green to a critical, screaming red. Jolt gives the guard a feral grin and dives for cover. The mission is complete.</p>
+</section>
+<div class="page-break">[--- PAGE BREAK ---]</div>
+<section>
+<div class="terminal-box"><h2>PART VI: THE VULTURE'S GAMBIT</h2><span class="cursor"></span></div>
+<h3>Scene: EXT. &amp; INT. TRAP PALACE - THE CLIMAX</h3>
+<p>The high-frequency whine of the Static Bomb intensifies, rising in pitch until it's a physical pressure in the air. The lights on the device blink in a frantic, final countdown. In the antechamber, <span class="character-name">Grave Martel</span> shoves <span class="character-name">'Parley' Jex</span> back, a grim satisfaction on his face. Outside, <span class="character-name">Vex</span> grins from his buggy, watching the scene on a drone feed, his moment of total victory at hand. He can almost taste it.</p>
+<blockquote><span class="character-name">VEX:</span><br/> "That's it... that's it... blow it all to hell!"</blockquote>
+<p>The whine abruptly stops.</p>
+<p>But there is no data burst. No city-wide broadcast.</p>
+<p>Instead, a new sound begins. A deep, sub-harmonic hum that vibrates in the bones. The very air grows thick, heavy, like trying to breathe underwater. A faint, almost invisible shimmer, like heat haze off hot asphalt, envelops the entire Trap Palace.</p>
+<blockquote><span class="character-name">VEX'S DRIVER:</span><br/> "What's that? What's that noise? My Drip... it feels... cold."</blockquote>
+<p>In the antechamber, Martel feels it too. The psychic energy in the room is being suppressed. Neutralized. He looks at Jex, who seems just as confused. This is not his doing.</p>
+<p>Then, from the shadows of a nearby archway, a figure steps into the chaos of the battlefield. It's a woman with deep copper-red hair and acidic green eyes. She wears a rose-pink mesh top and a chrome jacket. It's <span class="character-name">Molly</span>. But... not. Her movements are too precise, her smile too empty. It's <span class="character-name">E1, The Lure</span>.</p>
+<blockquote><span class="character-name">E1:</span><br/> (Her voice a perfect, soulless mimicry of Molly's warmth)<br/> "Did you miss me?"</blockquote>
+<p>For a second, the fighting outside falters. SS9 grunts stare, confused by the sudden appearance of the Bloomqueen in the middle of their assault. The momentary distraction is all it takes.</p>
+<p>From hidden positions on the rooftops and in the darkened alleyways, figures emerge. They are <span class="character-name">CIA Blacksite troopers</span>, dressed in sterile, grey tactical gear. They move with an unnatural silence, an eerie calm that stands in stark contrast to the battle's chaos. At their center is a slender woman with pale hair and vacant, sea-green eyes—<span class="character-name">B1, The Dampener</span>. She is the source of the psychic quiet, her presence absorbing the rage and fear around her, turning the battlefield into a sterile operating theater.</p>
+<p>The attack is brutally efficient.
+            One of Vex's men, turning to shout at the E1 apparition, is dropped by a silent pulse round to the back of the head. <em>Thump</em>.
+            One of Martel's enforcers, crouched behind cover, is pulled into the shadows and dispatched with a blade. <em>Gurgle</em>.
+            It's not a fight; it's a culling. Non-Echo gang members on both sides are neutralized with chilling precision.</p>
+<p><span class="character-name">Vex</span> watches in horror as his forces are systematically dismantled.</p>
+<blockquote><span class="character-name">VEX:</span><br/> "Who the FUCK ARE—"</blockquote>
+<p>A figure lands on the hood of his buggy, silent as a falling shadow. She has a sharp, blood-red bob haircut and cold, hard emerald eyes that hold nothing but analytical contempt. <span class="character-name">M1, the Alpha Assassin</span>. She looks at Vex not as a person, but as a variable to be deleted.</p>
+<blockquote><span class="character-name">VEX:</span><br/> "Get off my ride, you—"</blockquote>
+<p>He swings a heavy wrench at her head. M1 sidesteps the clumsy blow, her movement impossibly fluid. She grabs his arm, and there's a sickening <em>CRUNCH</em> as the bone breaks. Vex screams, a sound of rage and agony. He tries to draw his sidearm with his other hand.</p>
+<p>M1 is already there. She drives a sleek, vibrating combat knife deep into his chest, pinning him to his seat.</p>
+<blockquote><span class="character-name">M1:</span><br/> (Her voice is a clinical whisper)<br/> "Threat assessment: negligible. Terminating."</blockquote>
+<p>She twists the knife and retracts it in one clean motion. Vex slumps over, the last expression on his face one of utter, uncomprehending shock. The Rush Captain of SS9 is dead.</p>
+<p>At that exact moment, the Static Bomb finally detonates. But the data doesn't spray outwards. The Null Field contains the blast. A previously cloaked <span class="character-name">CIA drone</span>, a black, insect-like machine, hovers directly over the Palace. It projects a beam of energy downwards, and the torrent of data, every secret the Trap Palace ever held, is siphoned upwards in a swirling vortex of green code, vacuumed cleanly into the drone's containment unit.</p>
+<p>Their victory, their leverage, their very purpose for being here—stolen from them in a matter of seconds.</p>
+<p><span class="character-name">Grave Martel</span> sees Vex fall. He sees the drone inhale the data. He understands. This was never their play. They were just the battering ram used to crack the door open for a more intelligent predator.</p>
+<p>His professionalism overrides any shock. He grabs his two remaining men.</p>
+<blockquote><span class="character-name">MARTEL:</span><br/> "Withdraw. Now. Mission is a catastrophic failure."</blockquote>
+<p>He and his team disappear back into the tunnels, leaving the bodies of their fallen comrades behind.</p>
+<p>Aboard the CIA drone, a comm channel opens. <span class="character-name">Director Finch's</span> voice is calm, satisfied, echoing only to his operatives on the ground.</p>
+<blockquote><span class="character-name">DIRECTOR FINCH (COMMS):</span><br/> "Asset secured. All units, exfiltrate. A very productive evening."</blockquote>
+<p>The CIA forces vanish as quickly as they arrived. <span class="character-name">M1</span> gives Vex's body one last dismissive look before leaping from the buggy and melting into the shadows. <span class="character-name">E1</span> flickers and dissolves into static. The Null Field disengages.</p>
+<p>Silence falls on the battlefield, broken only by the crackling of fires and the groans of the wounded. The surviving members of SS9 and Purple Reign stare at the empty sky, then at the bodies of their friends, their leaders. They have been utterly, completely, and hopelessly outplayed. They didn't just lose; they did exactly what the enemy wanted them to.</p>
+</section>
+<div class="page-break">[--- PAGE BREAK ---]</div>
+<section>
+<div class="terminal-box"><h2>EPILOGUE: THE COMMON ENEMY</h2><span class="cursor"></span></div>
+<h3>Scene: A Blood-Stained Alley in the No-Man's Land between Faction Territories. An Hour Later.</h3>
+<p>The fires of the Trap Palace are a dull, orange glow against the bruised twilight sky. The area is a morgue of smoldering vehicles and fallen gang members.</p>
+<p>Two figures emerge from the shadows, approaching each other from opposite ends of the alley.</p>
+<p>It is <span class="character-name">Grave Martel</span>. His trench coat is torn, and a fresh cut bleeds sluggishly on his cheek. His face, usually a mask of cold professionalism, is etched with a rare, profound fury.</p>
+<p>Opposite him is not Vex, but <span class="character-name">"Scrap" Riva</span>. Her goggles are cracked, and her face is streaked with tears and grime. She holds Vex's bloody rifle in her hands, her knuckles white. She is all that remains of SS9's command on the field.</p>
+<p>They stop, a dozen feet apart. There's no tension of an impending fight. The air is too heavy with shared grief and humiliation for that.</p>
+<blockquote><span class="character-name">RIVA:</span><br/> (Her voice is hoarse, broken)<br/> "They took him. Just... erased him. Like he was nothing. A glitch."</blockquote>
+<p>Martel nods slowly, his gaze fixed on the distant, silent Spire of Static, the heart of CIA control.</p>
+<blockquote><span class="character-name">MARTEL:</span><br/> "They used us. All of us. They let us break the lock, then they walked away with the prize. It was... efficient."</blockquote>
+<p>The word "efficient" comes out like a curse. For the first time, his professional respect for ruthless strategy has been curdled into personal hatred.</p>
+<blockquote><span class="character-name">RIVA:</span><br/> "Viktor's screaming. Ranting about broken variables. But he doesn't get it. This wasn't a calculation. This was an execution."<br/> (She looks down at the rifle in her hands, then back up at Martel, her eyes burning with a new, cold fire.)<br/> "My bomb was supposed to free us. All it did was feed the real monster."</blockquote>
+<p>Martel doesn't reply. He simply looks at her, then at the bodies of his own men being recovered by a quiet Purple Reign cleanup crew nearby. He sees the SS9 survivors doing the same, their usual manic energy replaced by a somber, shell-shocked stillness.</p>
+<p>He and Riva are nothing alike. Their factions stand for opposite principles. Their leaders will want to blame each other for the failure. But in this moment, in this shared, bloody alley, none of that matters. They are no longer just rivals. They are the survivors of the same massacre.</p>
+<blockquote><span class="character-name">MARTEL:</span><br/> "They have a new weapon."</blockquote>
+<blockquote><span class="character-name">RIVA:</span><br/> (A bitter, humorless smile)<br/> "Yeah. Us."</blockquote>
+<p>They didn't win. The Trapline wasn't truly defeated, just replaced. Their alliance is over. But a new, unspoken understanding hangs in the air between them, heavier than any formal truce.</p>
+<p>They have a common enemy. A real one. Not a rival for territory, but a puppeteer who sees them all as disposable. And the hatred they feel for that enemy is pure, absolute, and far more dangerous than the animosity they ever felt for each other.</p>
+<p>The war for 9BL0CK can wait.</p>
+</section>
+<div class="text-center text-sm text-gray-500 mt-10">
+            ***<br/>END OF FILE<br/>***
+        </div>
+</div>
+</body>
+</html>

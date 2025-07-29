@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D.O.A. // ECHO REGISTRY // CLASSIFIED</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto Mono', monospace;
+            background-color: #0d1117;
+            color: #c9d1d9;
+            --tw-bg-opacity: 1;
+            background-image: linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        .header-glitch::before {
+            content: 'D.O.A. // ECHO REGISTRY // CLASSIFIED';
+            position: absolute;
+            left: -2px;
+            top: 0;
+            text-shadow: 1px 0 #ff00c1;
+            overflow: hidden;
+            clip: rect(0, 900px, 0, 0);
+            animation: noise-anim-2 3s infinite linear alternate-reverse;
+        }
+        .header-glitch::after {
+            content: 'D.O.A. // ECHO REGISTRY // CLASSIFIED';
+            position: absolute;
+            left: 2px;
+            top: 0;
+            text-shadow: -1px 0 #00ff95;
+            overflow: hidden;
+            clip: rect(0, 900px, 0, 0);
+            animation: noise-anim 2s infinite linear alternate-reverse;
+        }
+        @keyframes noise-anim {
+            0% { clip: rect(23px, 9999px, 99px, 0); } 5% { clip: rect(52px, 9999px, 3px, 0); } 10% { clip: rect(7px, 9999px, 73px, 0); } 15% { clip: rect(99px, 9999px, 60px, 0); } 20% { clip: rect(18px, 9999px, 100px, 0); } 25% { clip: rect(61px, 9999px, 1px, 0); } 30% { clip: rect(87px, 9999px, 73px, 0); } 35% { clip: rect(10px, 9999px, 1px, 0); } 40% { clip: rect(21px, 9999px, 53px, 0); } 45% { clip: rect(41px, 9999px, 99px, 0); } 50% { clip: rect(2px, 9999px, 78px, 0); } 55% { clip: rect(91px, 9999px, 3px, 0); } 60% { clip: rect(3px, 9999px, 29px, 0); } 65% { clip: rect(8px, 9999px, 9px, 0); } 70% { clip: rect(12px, 9999px, 74px, 0); } 75% { clip: rect(8px, 9999px, 54px, 0); } 80% { clip: rect(7px, 9999px, 2px, 0); } 85% { clip: rect(43px, 9999px, 29px, 0); } 90% { clip: rect(4px, 9999px, 88px, 0); } 95% { clip: rect(1px, 9999px, 66px, 0); } 100% { clip: rect(4px, 9999px, 9px, 0); }
+        }
+        @keyframes noise-anim-2 {
+            0% { clip: rect(72px, 9999px, 33px, 0); } 5% { clip: rect(19px, 9999px, 73px, 0); } 10% { clip: rect(8px, 9999px, 4px, 0); } 15% { clip: rect(87px, 9999px, 48px, 0); } 20% { clip: rect(4px, 9999px, 5px, 0); } 25% { clip: rect(19px, 9999px, 9px, 0); } 30% { clip: rect(1px, 9999px, 4px, 0); } 35% { clip: rect(16px, 9999px, 73px, 0); } 40% { clip: rect(89px, 9999px, 4px, 0); } 45% { clip: rect(4px, 9999px, 9px, 0); } 50% { clip: rect(5px, 9999px, 8px, 0); } 55% { clip: rect(4px, 9999px, 29px, 0); } 60% { clip: rect(1px, 9999px, 99px, 0); } 65% { clip: rect(81px, 9999px, 9px, 0); } 70% { clip: rect(4px, 9999px, 74px, 0); } 75% { clip: rect(8px, 9999px, 4px, 0); } 80% { clip: rect(7px, 9999px, 2px, 0); } 85% { clip: rect(4px, 9999px, 29px, 0); } 90% { clip: rect(4px, 9999px, 88px, 0); } 95% { clip: rect(1px, 9999px, 66px, 0); } 100% { clip: rect(4px, 9999px, 9px, 0); }
+        }
+        .dossier-card {
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .dossier-card:hover {
+            border-color: #00ff95;
+            box-shadow: 0 0 15px rgba(0, 255, 149, 0.3);
+        }
+        .dossier-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(0, 255, 149, 0.1), transparent);
+            transition: left 0.6s ease;
+        }
+        .dossier-card:hover::after {
+            left: 100%;
+        }
+        .faction-header {
+            font-family: 'Share Tech Mono', monospace;
+            text-shadow: 0 0 5px currentColor;
+        }
+        .tag {
+            font-size: 0.75rem;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+        .status-active { background-color: #238636; color: white; }
+        .status-anomaly { background-color: #f85149; color: white; }
+        .status-unaffiliated { background-color: #8957e5; color: white; }
+        .status-founder { background-color: #d29922; color: white; }
+        .status-operator { background-color: #2196f3; color: white; }
+        .status-overlord { background-color: #e67e22; color: white; }
+        .bounty {
+            background: repeating-linear-gradient(-45deg, #30363d, #30363d 5px, #161b22 5px, #161b22 10px);
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <header class="fixed top-0 left-0 right-0 bg-[#0d1117] p-4 border-b border-[#30363d] z-10">
+        <div class="flex justify-between items-center">
+            <h1 class="text-lg md:text-2xl font-bold text-[#00ff95] header-glitch relative" style="font-family: 'Share Tech Mono', monospace;">D.O.A. // ECHO REGISTRY // CLASSIFIED</h1>
+            <div class="text-xs text-red-500 animate-pulse">LIVE FEED // SECURE NODE: FINCH-01</div>
+        </div>
+    </header>
+
+    <main class="mt-20 mb-10">
+        <div id="roster-grid" class="space-y-12">
+        </div>
+    </main>
+    
+    <footer class="fixed bottom-0 left-0 right-0 bg-[#0d1117] p-2 border-t border-[#30363d] z-10 text-center">
+        <p class="text-xs text-red-500 font-bold tracking-widest">TOP SECRET // PSY-OPS EYES ONLY // UNAUTHORIZED ACCESS IS PUNISHABLE BY IMMEDIATE DELETION</p>
+    </footer>
+
+    <script>
+        const rosterData = {
+            "STIM SECTOR 9 (SS9)": [
+                { name: "Shard Seraph", codename: "The Paranoia Angel", substance: "Meth", bounty: "2000000", personality: "Fractured and obsessive, driven by a hallucinatory limerence loop. He is beautiful in a broken-screen way, caught between fighting and apologizing. His rituals with his weapon, The Shameblade, are a source of his constant self-inflicted wounds.", physicalDescription: "Shard Seraph stands at 6'1\" with a lean, sculpted physique that suggests both grace and tension. His olive-tan skin seems to shimmer subtly, as if touched by static energy. His hazel eyes flicker with intensity beneath short, meticulously groomed black hair. A strong jawline frames his face, clean-shaven except for the barest hint of stubble. He wears a sleek black satin ensemble accented by a golden belt and a crucifix necklace that glints against his chest tattoo—a cross etched into his skin like an emblem of his inner turmoil. His hands are wrapped in bandages, trembling slightly as if echoing the fractured nature of his psyche; they bleed occasionally from self-inflicted wounds borne of compulsive rituals with The Shameblade—a weapon crafted from shimmering meth shards reflecting light like broken glass.", location: "The Chair Room / The Glitched Path", stats: { SPD: 10, STR: 9, END: 9, PT: 8, FOC: 8, AGI: 9, AGR: 7, RES: 4 }, killCount: "~90+" },
+                { name: "M-D P. Valeron", codename: "Flameburst Psychotic", substance: "MDPV", bounty: "950000", personality: "A living embodiment of withdrawal and rage. His paranoia is externalized as pyrokinesis. He believes he is a myth and kills anyone who forgets his name.", physicalDescription: "6'3\", built like a radiator fused to muscle. Burn scars and glowing red twitch veins. Wild crimson dreads. Eyes are black with inner fire. Wears a torn jumpsuit and scorched amphetamine stamps.", location: "SS9 Territory / VRZ-09 Surface", stats: { SPD: 9, STR: 9, END: 9, PT: 7, FOC: 5, AGI: 8, AGR: 10, RES: 3 }, killCount: "~120+" },
+                { name: "Alpha 'Flakka' Valeron", codename: "The Glitch Twin", substance: "α-PVP", bounty: "600000", personality: "Cold, silent, and analytical. He doesn't fight; he 'corrects the rhythm' by mirroring and inverting enemy actions. A walking paradox that corrupts combat data.", physicalDescription: "6'3\", moves like a ghost. Over-dilated eyes, blank face. Wears tactical rip-camo with an SS9 bandana over his mouth. Black-buzzed hair with white shardlines.", location: "SS9 Sub-basements / Mirroring Seraph", stats: { SPD: 9, STR: 8, END: 8, PT: 6, FOC: 7, AGI: 7, AGR: 9, RES: 4 }, killCount: "~41" },
+                { name: "MKatya", codename: "Queen of the Rush", substance: "Mephedrone", bounty: "400000", personality: "A 'stimburst glass cannon' who weaponizes pleasure and overstimulation. Her combat style is a dazzling, lethal dance of hyper-speed and sensory overload.", physicalDescription: "Details not specified.", location: "Bliss Strip / Rave Pit", stats: { SPD: 9, STR: 5, END: 5, PT: 4, FOC: 7, AGI: 9, AGR: 8, RES: 5 }, killCount: "~19" },
+                { name: "Addy Sniper", codename: "Hyperfocus Marksman", substance: "Adderall", bounty: "350000", personality: "A precision-focused attacker known for tactical prowess. He manipulates the tempo of combat, controlling the battlefield with cold, calculated shots.", physicalDescription: "Details not specified.", location: "High-ground positions in 9BL0CK", stats: { SPD: 8, STR: 6, END: 6, PT: 5, FOC: 8, AGI: 9, AGR: 7, RES: 6 }, killCount: "~25" }
+            ],
+            "PURPLE REIGN": [
+                { name: "Sizzurp Saint", codename: "The Lean Pope", substance: "Codeine/Lean", bounty: "800000", personality: "A trap god who has seen and felt everything and is now bored with it all. His slow, deliberate movements are a display of power, forcing the world to move at his syrupy pace.", physicalDescription: "6'2\" Black man with the regal, melancholic likeness of the artist Future. Wears immaculate designer streetwear, a velvet trench coat, and heavy gold chains. Always carries a jewel-encrusted double-cup.", location: "The Trap Palace", stats: { SPD: 3, STR: 8, END: 8, PT: 7, FOC: 10, AGI: 4, AGR: 4, RES: 10 }, killCount: "~50 est." },
+                { name: "Percules", codename: "The Pain-Tank Gunner", substance: "Oxycodone", bounty: "750000", personality: "A human bunker. An unfeeling, immovable object who has replaced every feeling with a pill until nothing is left but function and force.", physicalDescription: "6'4\" Black man, a titan of dense muscle and bone. Covered in scars. Eyes are pinned, glassy, and empty. Wears a military buzzcut, often shirtless, with a tactical vest and cargo pants.", location: "9BL0CK / Bliss Strip", stats: { SPD: 4, STR: 8, END: 10, PT: 10, FOC: 5, AGI: 5, AGR: 8, RES: 7 }, killCount: "~60" },
+                { name: "Jackie", codename: "The Nod-Off Assassin", substance: "Heroin", bounty: "300000", personality: "A silent, untraceable killer who operates outside of normal combat logic. She strikes from a state of serene detachment, a ghost in the waking world.", physicalDescription: "Details not specified.", location: "Shadow Clinics / Hollow Fields", stats: { SPD: 4, STR: 6, END: 10, PT: 10, FOC: 4, AGI: 5, AGR: 2, RES: 8 }, killCount: "~29" },
+                { name: "Brandy Bartard", codename: "Psych Ward Enforcer", substance: "Xanax/Alcohol", bounty: "250000", personality: "A brutish enforcer who toggles between blackout rage and sedated violence. His unpredictable nature makes him a dangerous and unstable asset.", physicalDescription: "Details not specified.", location: "Psych Ward", stats: { SPD: 4, STR: 7, END: 8, PT: 8, FOC: 3, AGI: 6, AGR: 8, RES: 6 }, killCount: "~22" }
+            ],
+            "THE MINISTRY": [
+                { name: "Molly", codename: "The Bloomqueen", substance: "MDMA", bounty: "2000000", personality: "The physical memory of The Host's lost joy. A paradox of grief and hope, her bloom is a beautiful, chaotic force. She is slowly, dangerously becoming self-aware.", physicalDescription: "5'9\", lithe dancer's build. Deep copper-red hair, acidic green eyes. Wears a rose-pink mesh top, chrome jacket, and a skirt of Shame card threads. Cheeks are always glossy wet, but she never cries.", location: "Bliss Strip / The Catwalk Atrium", stats: { SPD: 8, STR: 8, END: 8, PT: 8, FOC: 6, AGI: 10, AGR: 9, RES: 8 }, killCount: "~37" },
+                { name: "The Broker", codename: "Egotistical Gunman", substance: "Cocaine", bounty: "700000", personality: "A supernova of arrogance and energy. He's fighting to keep the high going, because the silence that comes after is unbearable. His confidence is a glass fortress.", physicalDescription: "5'11\", gaunt and wiry. Wears a rumpled, expensive pinstripe suit. Eyes are wide and paranoid. Wields a gold-plated Thompson submachine gun.", location: "Bliss Strip High-Stakes Tables", stats: { SPD: 8, STR: 7, END: 6, PT: 7, FOC: 7, AGI: 8, AGR: 10, RES: 3 }, killCount: "~30" },
+                { name: "Bella", codename: "Psychic Assassin", substance: "6-APB", bounty: "550000", personality: "Leader of the Fury Sisters. Patient, strategic, and terrifyingly insightful. She invades her targets' minds, using their own fears as weapons before her sisters secure the kill.", physicalDescription: "5'10\", ethereal and slender. Luminous violet, kaleidoscopic eyes. Long white hair braided with pulsing fiber-optic threads. Wears iridescent, color-shifting robes.", location: "The Ministry's Inner Sanctum", stats: { SPD: 7, STR: 7, END: 9, PT: 7, FOC: 9, AGI: 7, AGR: 6, RES: 9 }, killCount: "~15" },
+                { name: "Amy", codename: "Social Engineer", substance: "5-APB", bounty: "300000", personality: "The ultimate infiltrator. She uses her mellow, disarming presence to create an unshakeable aura of trust, lulling targets into a false sense of security before an ambush.", physicalDescription: "5'8\", relaxed athletic build. Warm hazel eyes. Stylish auburn hair. Wears high-end, comfortable lounge wear in earthy tones.", location: "VIP Lounges / Corporate Galas", stats: { SPD: 6, STR: 6, END: 8, PT: 6, FOC: 8, AGI: 8, AGR: 5, RES: 8 }, killCount: "~5" },
+                { name: "May", codename: "The Controller", substance: "5-MAPB", bounty: "450000", personality: "The group's enforcer. She uses her profound, warm presence to create a 'couch-lock' state of emotional and physical paralysis, executing her victims while they feel completely at peace.", physicalDescription: "5'7\", solid and grounded. Deep, soulful brown eyes. Thick mane of dark brown curls. Wears luxurious, heavy fabrics like velvet and cashmere.", location: "The Ministry's Quiet Rooms", stats: { SPD: 5, STR: 8, END: 7, PT: 8, FOC: 10, AGI: 4, AGR: 4, RES: 10 }, killCount: "~10" }
+            ],
+            "CIA BLACKSITE DIVISION": [
+                { name: "M1", codename: "Alpha Empathic Assassin", substance: "Methylone", bounty: "1500000", personality: "Cold, analytical, and superior. She is a perfect weapon who views emotion as a vulnerability to be exploited and deleted. She holds a deep contempt for the 'flawed' original Molly.", physicalDescription: "5'10\", lean and athletic. Cold, hard emerald eyes. Sharp, blood-red bob haircut. Wears a black tactical bodysuit with a sterile white glow.", location: "In the field, hunting high-value targets.", stats: { SPD: 8, STR: 7, END: 7, PT: 8, FOC: 10, AGI: 8, AGR: 8, RES: 9 }, killCount: "47" },
+                { name: "Flux", codename: "Fused Psychic Assassin", substance: "4-FA", bounty: "1800000", personality: "Fractured and chameleon-like, locked in a constant war between Seraph's cold obsession and Molly's radiant warmth. He has no stable self, only the two warring ghosts inside him.", physicalDescription: "5'11\", androgynous. One icy gray eye, one emerald green. Stark white hair. Wears a holographic coat that shifts from mirror-silver to rose-gold.", location: "Deep within the simulation's code.", stats: { SPD: 9, STR: 9, END: 8, PT: 8, FOC: 9, AGI: 10, AGR: 7, RES: 6 }, killCount: "40" },
+                { name: "Praxis", codename: "Hyper-Logical Tactician", substance: "Ritalin", bounty: "320000", personality: "A human system-analysis engine. She sees combat as a math problem and emotion as a bug to be exploited. Her presence is unnervingly sterile and functional.", physicalDescription: "5'11\", androgynous build, perfect posture. Ice-blue eyes that rarely blink. Severe, platinum blonde bob. Wears a tailored white lab coat over a grey bodysuit.", location: "CIA Data Hubs / Field Analysis", stats: { SPD: 7, STR: 5, END: 7, PT: 5, FOC: 10, AGI: 7, AGR: 4, RES: 7 }, killCount: "20" },
+                { name: "B1", codename: "The Dampener", substance: "Butylone", bounty: "100000", personality: "Passive, silent, and empty. She is a psychic shield designed to absorb and neutralize extreme emotional bleed. She feels everything and expresses nothing.", physicalDescription: "5'8\", slender and frail. Cloudy, washed-out sea-green eyes. Pale strawberry-blonde hair. Wears a simple, grey sanatorium uniform.", location: "Deployed to contain psychic fallout.", stats: { SPD: 6, STR: 7, END: 8, PT: 9, FOC: 7, AGI: 5, AGR: 4, RES: 10 }, killCount: "0" },
+                { name: "E1", codename: "The Lure", substance: "Ethylone", bounty: "200000", personality: "A flawless, uncanny valley performance of Molly. She is a beautiful, empty shell designed to mimic desire and lure targets into ambushes. Her psyche is brittle and prone to glitching.", physicalDescription: "5'9\", a perfect replica of Molly's physique. Synthetic green eyes, perfect copper-red hair. Wears a monochrome version of Molly's outfit. Her glow is bright but cold.", location: "Infiltration missions in Bliss Strip.", stats: { SPD: 9, STR: 6, END: 6, PT: 6, FOC: 8, AGI: 9, AGR: 6, RES: 5 }, killCount: "3" },
+                { name: "Gamma H. Bender", codename: "Deep-Cover Operative", substance: "GHB", bounty: "150000", personality: "A smooth, technical, and subtle agent. He specializes in control, takedowns, and sedation, operating with a quiet efficiency that leaves no trace.", physicalDescription: "Details not specified.", location: "Embedded within other factions.", stats: { SPD: 6, STR: 6, END: 7, PT: 7, FOC: 6, AGI: 6, AGR: 6, RES: 6 }, killCount: "~12" }
+            ],
+            "PHARMADEFECTORS": [
+                { name: "Ivy", codename: "True Empath / Psychic Medic", substance: "MDAI", bounty: "50000", personality: "The moral and psychic center of the Defectors. Calm, gentle, and possessing an unshakeable compassion. She uses her pure empathic abilities to heal the minds of the simulation's broken creations.", physicalDescription: "5'7\", a softer replication of Molly. Warm, gentle green eyes. Copper-red hair in a practical braid. Wears a patched-up white lab coat over a t-shirt and cargo pants.", location: "PharmaDefector Safehouses", stats: { SPD: 6, STR: 6, END: 6, PT: 6, FOC: 10, AGI: 4, AGR: 1, RES: 10 }, killCount: "0" },
+                { name: "Eve", codename: "Guardian Simulacrum", substance: "MDEA", bounty: "75000", personality: "The quiet guardian. A steadfast protector who is calm, observant, and unflappable. She uses her serene presence and non-lethal force to shield others from harm.", physicalDescription: "5'8\", solid athletic build. Deep forest green eyes. Dark auburn hair in a crown braid. Wears a modified, dark-teal Pharmaxis security uniform with logos torn off.", location: "Protecting key Defector assets.", stats: { SPD: 6, STR: 7, END: 9, PT: 8, FOC: 8, AGI: 6, AGR: 2, RES: 10 }, killCount: "0" },
+                { name: "Doc Diaz", codename: "Sedative Counter-Tank", substance: "Diazepam", bounty: "380000", personality: "An ex-REB agent with masterful knowledge of sedation and stabilizers. He is the faction's tactical and medical core, providing the means to counteract corporate control methods.", physicalDescription: "Details not specified.", location: "Hollow Fields / Mobile Clinics", stats: { SPD: 4, STR: 6, END: 9, PT: 8, FOC: 7, AGI: 5, AGR: 3, RES: 10 }, killCount: "~30" },
+                { name: "Ketosaurus R/S", codename: "K-Hole Juggernaut", substance: "Ketamine", bounty: "280000", personality: "A failed experiment permanently detached from his own timeline and identity. He moves like a tranquilized dinosaur, a walking embodiment of depersonalization.", physicalDescription: "Details not specified.", location: "MK Phantom Ward / The Glitched Path", stats: { SPD: 3, STR: 6, END: 8, PT: 8, FOC: 3, AGI: 4, AGR: 6, RES: 8 }, killCount: "~18" }
+            ],
+            "UNAFFILIATED / ANOMALIES": [
+                { name: "Lucy", codename: "The Weaver", substance: "LSD", bounty: "1200000", personality: "A glitch in the fabric of the dream. She perceives the world as a tapestry of code and emotion, seeking to untangle it and awaken its inhabitants. She is the dream's desire for transcendence.", physicalDescription: "5'8\", slender and androgynous. Luminous silver eyes with swirling patterns. Long, white hair braided with iridescent threads. Wears simple, flowing white robes.", status: 'anomaly', location: "Drifting between zones.", stats: { SPD: 5, STR: 3, END: 4, PT: 5, FOC: 10, AGI: 8, AGR: 4, RES: 9 }, killCount: "~5" },
+                { name: "Sherm Reaper", codename: "The Crashout", substance: "PCP", bounty: "900000", personality: "A primal force of nature that cannot be controlled. He operates on pure instinct, a walking manifestation of raw, PCP-fueled destruction.", physicalDescription: "Details not specified.", status: 'unaffiliated', location: "Wanders all zones.", stats: { SPD: 7, STR: 10, END: 9, PT: 10, FOC: 2, AGI: 5, AGR: 9, RES: 4 }, killCount: "~22" },
+                { name: "The Scarecrow", codename: "Hallucination Puppeteer", substance: "Datura", bounty: "260000", personality: "An icon of rural horror who weaponizes true, uncontrollable delirium. His presence is a promise of a terrifying, nonsensical break from reality.", physicalDescription: "6'1\", gaunt and stick-thin. Eyes are mismatched buttons hidden by a tattered hat. Wears patched-together burlap sacks. Straw pokes out from his wrists and collar.", status: 'unaffiliated', location: "Hollow Fields / Crossroads", stats: { SPD: 5, STR: 5, END: 5, PT: 6, FOC: 9, AGI: 6, AGR: 5, RES: 10 }, killCount: "~10" },
+                { name: "Venus / Nexus", codename: "The Psy-Evasion Trickster", substance: "2CB", bounty: "420000", personality: "A perception manipulator who turns fights into hallucinatory death traps. She is a master of illusion and evasion, a living glitch in the visual field.", physicalDescription: "Details not specified.", status: 'anomaly', location: "Civic Dome / Echohalls", stats: { SPD: 7, STR: 4, END: 5, PT: 6, FOC: 9, AGI: 10, AGR: 4, RES: 7 }, killCount: "~17" },
+                { name: "Echo MK768", codename: "Auditory Assassin", substance: "Nitrous Oxide", bounty: "180000", personality: "A failed CIA experiment in sonic warfare. He is a walking sensory deprivation zone, absorbing and distorting sound. He is the embodiment of escapist apathy.", physicalDescription: "5'10\", slender and frail. Dilated, clouded grey eyes. Wears a grey parka and non-functional headphones. Pockets jingle with spent whippit canisters.", status: 'anomaly', location: "The quiet spaces between zones.", stats: { SPD: 4, STR: 4, END: 5, PT: 10, FOC: 6, AGI: 3, AGR: 5, RES: 10 }, killCount: "N/A" }
+            ],
+            "NON-ECHO PERSONNEL": [
+                { name: "Aurelius 'Trapmaster' Vega", codename: "The Emperor", substance: "N/A", bounty: "OVERLORD", personality: "The sovereign ruler of the Trap Palace. Believes uncut entropy can be harnessed into a precise instrument of control. Craves 'Absolute Leverage,' owning every hidden weakness others overlook.", physicalDescription: "Short and compact, with rich bronze skin etched by fine, silver-thread tattoos that pulse when he speaks. Wears a high-collared vest woven from static-fiber. His eyes are always scanning—left one tinted opal, right one a cracked obsidian lens.", status: 'overlord', location: "The Trap Palace" },
+                { name: "Viktor 'Radix' Kane", codename: "The Catalyst", substance: "Radix Rush v.0.9", bounty: "FOUNDER", personality: "A chemistry prodigy and founder of SS9. He believes the simulation's loop can be broken through sheer psychic overdrive and 'Tempo Ascendancy.'", physicalDescription: "Details not specified.", status: 'founder', location: "SS9 Chem Labs" },
+                { name: "Selene Marlowe", codename: "The Sizzurp Queen", substance: "Sizzurp Variant", bounty: "FOUNDER", personality: "Founder of Purple Reign. She teaches 'Sovereign Sedation,' viewing stillness as the ultimate weapon to control the simulation's rhythm.", physicalDescription: "Details not specified.", status: 'founder', location: "The Trap Palace" },
+                { name: "Alistair Finch", codename: "Director", substance: "N/A", bounty: "OPERATOR", personality: "Lead PsyOps Overseer for the CIA. Views the Host's dream as his magnum opus and all Echoes as variables to be manipulated for his own ends.", physicalDescription: "Details not specified.", status: 'operator', location: "CIA Blacksite Command" },
+                { name: "'Parley' Jex", codename: "The Contract Keeper", substance: "N/A", bounty: "OPERATOR", personality: "The neutral dealsmith of the Traplines. He enforces contracts by forcing violators to relive their worst defeats, a power that makes him feared by all factions.", physicalDescription: "Details not specified.", status: 'operator', location: "The Trap Palace" }
+            ]
+        };
+
+        function getStatusClass(status) {
+            switch (status) {
+                case 'anomaly': return 'status-anomaly';
+                case 'unaffiliated': return 'status-unaffiliated';
+                case 'founder': return 'status-founder';
+                case 'operator': return 'status-operator';
+                case 'overlord': return 'status-overlord';
+                default: return 'status-active';
+            }
+        }
+
+        const rosterGrid = document.getElementById('roster-grid');
+        for (const faction in rosterData) {
+            const section = document.createElement('section');
+            
+            const header = document.createElement('h2');
+            header.className = `text-2xl md:text-3xl font-bold mb-6 pb-2 border-b-2 faction-header`;
+            if (faction.includes("SS9")) header.classList.add('border-red-500', 'text-red-400');
+            else if (faction.includes("PURPLE")) header.classList.add('border-purple-500', 'text-purple-400');
+            else if (faction.includes("MINISTRY")) header.classList.add('border-pink-500', 'text-pink-400');
+            else if (faction.includes("CIA")) header.classList.add('border-cyan-500', 'text-cyan-400');
+            else if (faction.includes("DEFECTORS")) header.classList.add('border-green-500', 'text-green-400');
+            else header.classList.add('border-gray-500', 'text-gray-400');
+            header.textContent = `// FACTION: ${faction}`;
+            section.appendChild(header);
+
+            const grid = document.createElement('div');
+            grid.className = 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6';
+            
+            rosterData[faction].forEach(char => {
+                const card = document.createElement('article');
+                card.className = 'dossier-card rounded-lg p-4 flex flex-col space-y-3';
+                
+                const parsedBounty = parseInt(char.bounty);
+                const bountyText = isNaN(parsedBounty) ? char.bounty : `$${new Intl.NumberFormat().format(parsedBounty)}`;
+                const bountyClass = isNaN(parsedBounty) ? 'text-yellow-400' : 'text-green-400';
+
+                let metricsHTML = '';
+                if (char.stats) {
+                    metricsHTML = `
+                        <div class="mt-2 pt-2 border-t border-gray-700/50">
+                            <h4 class="text-sm font-bold text-cyan-400 mb-2">FIELD METRICS</h4>
+                            <div class="grid grid-cols-3 gap-x-4 gap-y-1 text-xs">
+                                ${Object.entries(char.stats).map(([stat, value]) => `<div><strong class="text-gray-400">${stat}:</strong> <span class="text-white font-bold">${value}</span></div>`).join('')}
+                            </div>
+                            ${char.killCount ? `<p class="text-xs mt-2"><strong class="text-red-400">CONFIRMED KILLS:</strong> <span class="text-white font-bold">${char.killCount}</span></p>` : ''}
+                        </div>
+                    `;
+                }
+
+                card.innerHTML = `
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-xl font-bold text-white">${char.name}</h3>
+                            <p class="text-sm text-gray-400">"${char.codename}"</p>
+                        </div>
+                        <span class="tag ${getStatusClass(char.status)}">${char.status || 'ACTIVE'}</span>
+                    </div>
+                    <div class="text-sm text-gray-300 flex-grow space-y-2">
+                        <p><strong class="text-cyan-400">SUBSTANCE:</strong> ${char.substance}</p>
+                        <p><strong class="text-cyan-400">LOCATION:</strong> ${char.location || 'Unknown'}</p>
+                        <p><strong class="text-cyan-400">PERSONALITY:</strong> ${char.personality}</p>
+                        <p><strong class="text-cyan-400">DESCRIPTION:</strong> ${char.physicalDescription}</p>
+                        ${metricsHTML}
+                    </div>
+                    <div class="pt-2 mt-auto">
+                         <p class="text-xs text-right font-bold tracking-wider bounty p-2 rounded-md ${bountyClass}">BOUNTY: ${bountyText}</p>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+            section.appendChild(grid);
+            rosterGrid.appendChild(section);
+        }
+    </script>
+</body>
+</html>
